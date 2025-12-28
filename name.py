@@ -8,10 +8,13 @@ while True:
         break
     
     elif user_do == "목록":
+        print("저장된 항목들입니다.")
+        
         for i in name_box:
             i.name_input()
             i.age_input()
-        
+            print("----------")
+            
     elif user_do == "이름 넣기":
         user_name = input("이름을 입력하시오: ")
         user_age = int(input("나이를 입력하시오: "))
