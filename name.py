@@ -14,4 +14,9 @@ class name:
     def age_input(self):
         print(f"나이는{self.age}입니다.")
         
+new_poeple = name(user_name, user_age)
+
+name_box.append(new_poeple)
+
+
 
